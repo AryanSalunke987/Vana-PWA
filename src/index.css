@@ -215,3 +215,36 @@ h3 {
   color: var(--color-secondary);
   font-weight: 500;
 }
+
+/* AR Button */
+.ar-container {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+}
+
+.ar-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.ar-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+  background-color: var(--color-secondary);
+}
+
+.ar-button svg {
+  width: 20px;
+  height: 20px;
+}

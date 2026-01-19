@@ -1,6 +1,7 @@
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import Plant3DViewer from '../components/Plant3DViewer';
+import ARLauncher from '../components/ARLauncher';
 
 import tulsiModel from '../assets/Tulsi.glb';
 import aloeModel from '../assets/aloe_vera.glb';
@@ -58,6 +59,7 @@ export default function PlantDetail() {
                     <div className="model-wrapper">
                         {/* Pass actual GLB URL when available, otherwise null triggering placeholder */}
                         <Plant3DViewer modelUrl={plant.model} intensity={plant.intensity} />
+                        <ARLauncher modelUrl={plant.model} />
                     </div>
                 </section>
 
